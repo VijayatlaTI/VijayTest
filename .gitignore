@@ -1,0 +1,4 @@
+odoo/
+.vscode/
+__pycache__/
+*.pyc

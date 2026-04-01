@@ -1,0 +1,14 @@
+from selenium import webdriver
+from selenium.webdriver.common.by import By
+from selenium.webdriver.support.ui import WebDriverWait
+from selenium.webdriver.support import expected_conditions as EC
+
+driver = webdriver.Chrome()
+driver.get("https://www.google.com")
+
+# wait max 10 seconds for the search box to be visible
+search_box = WebDriverWait(driver, 10).until(
+    EC.visibility_of_element_located((By.NAME, "q"))
+)
+
+search_box.send_keys("Selenium Explicit Wait in Python")
